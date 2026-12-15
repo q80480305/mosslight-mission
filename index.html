@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#102a43" />
+    <meta
+      name="description"
+      content="星芽探险队：一款面向家庭共玩的原创逻辑、记忆、英语与数学学习游戏。"
+    />
+    <title>星芽探险队 · Mosslight Mission</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="game.js"></script>
+  </head>
+  <body>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <main class="app-shell">
+      <section id="startScreen" class="screen start-screen" aria-labelledby="gameTitle">
+        <div class="start-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> FAMILY LEARNING ADVENTURE</div>
+          <h1 id="gameTitle">星芽<span>探险队</span></h1>
+          <p class="title-english">Mosslight Mission</p>
+          <p class="lead">
+            跟着磁力耳兔 <strong>露露</strong> 穿过孢子森林。记住闪光、听懂单词、
+            数一数露珠，再用自己的路线点亮星芽塔。
+          </p>
+          <div class="skill-chips" aria-label="学习目标">
+            <span><i>✦</i> 逻辑</span>
+            <span><i>◌</i> 记忆</span>
+            <span><i>EN</i> 英语</span>
+            <span><i>＋</i> 数学</span>
+          </div>
+          <button id="startButton" class="button button-primary button-large" type="button">
+            <span>开始探险</span><b>→</b>
+          </button>
+          <p class="microcopy">无需账号 · 无广告 · 可随时重试</p>
+        </div>
+
+        <div class="hero-art" aria-label="原创机械兔与菌类森林插画" role="img">
+          <div class="orbit orbit-a"></div>
+          <div class="orbit orbit-b"></div>
+          <div class="moon"></div>
+          <div class="mountain mountain-back"></div>
+          <div class="mountain mountain-front"></div>
+          <div class="mushroom mushroom-a"><span></span></div>
+          <div class="mushroom mushroom-b"><span></span></div>
+          <div class="mushroom mushroom-c"><span></span></div>
+          <div class="hero-rabbit" aria-hidden="true">
+            <div class="rabbit-ear ear-left"></div>
+            <div class="rabbit-ear ear-right"></div>
+            <div class="rabbit-head"><span class="rabbit-eye eye-left"></span><span class="rabbit-eye eye-right"></span><span class="rabbit-nose"></span></div>
+            <div class="rabbit-body"><span class="rabbit-badge">✦</span><span class="rabbit-belt"></span></div>
+            <div class="rabbit-foot foot-left"></div><div class="rabbit-foot foot-right"></div>
+            <div class="rabbit-spark spark-one">✦</div><div class="rabbit-spark spark-two">·</div>
+          </div>
+          <div class="hero-ground"></div>
+          <div class="hero-label"><span class="label-kicker">TODAY'S ROUTE</span><strong>雾谷 → 星芽塔</strong><span class="label-line"></span></div>
+        </div>
+
+        <button id="parentButton" class="parent-link" type="button"><span>⌁</span> 家长说明</button>
+      </section>
+
+      <section id="gameScreen" class="screen game-screen is-hidden" aria-live="polite">
+        <header class="game-header">
+          <button id="homeButton" class="icon-button" type="button" aria-label="回到首页">⌂</button>
+          <div class="brand-lockup"><span class="brand-mark">✦</span><div><strong>星芽探险队</strong><small>MOSSLIGHT MISSION</small></div></div>
+          <div class="header-actions">
+            <button id="speakButton" class="icon-button" type="button" aria-label="重播指令">♬</button>
+            <button id="hintButton" class="icon-button hint-button" type="button" aria-label="获得提示">?</button>
+          </div>
+        </header>
+
+        <div class="progress-row">
+          <div class="progress-label"><span id="phaseKicker">MISSION 01</span><strong id="phaseTitle">萤火记忆</strong></div>
+          <div class="progress-track" aria-label="任务进度"><div id="progressBar" class="progress-bar"></div></div>
+          <div id="starMeter" class="star-meter" aria-label="已获得星芽">○ ○ ○ ○ ○</div>
+        </div>
+
+        <div class="game-layout">
+          <aside class="mission-rail">
+            <div class="rail-card rabbit-card">
+              <div class="mini-rabbit"><span class="mini-ear mini-ear-left"></span><span class="mini-ear mini-ear-right"></span><span class="mini-face"><i></i><i></i></span></div>
+              <div><span class="rail-kicker">你的伙伴</span><strong>露露</strong><p>准备好点亮森林了吗？</p></div>
+            </div>
+            <div class="rail-card learning-card">
+              <span class="rail-kicker">本轮练习</span>
+              <ul id="learningList">
+                <li><span class="list-icon">◌</span>短时记忆</li>
+                <li><span class="list-icon">EN</span>图片英语</li>
+                <li><span class="list-icon">＋</span>数量关系</li>
+                <li><span class="list-icon">↗</span>路线规划</li>
+              </ul>
+            </div>
+            <div class="rail-tip"><span>小提示</span><p id="railTipText">先看看闪光的顺序，不用着急。</p></div>
+          </aside>
+
+          <section class="mission-panel">
+            <div class="mission-intro">
+              <div><span class="mission-number" id="missionNumber">01</span><div><span class="rail-kicker" id="taskType">MEMORY TRAIL</span><h2 id="taskHeading">记住萤火虫的顺序</h2></div></div>
+              <p id="taskDescription">闪光结束后，按相同顺序点亮花瓣。</p>
+            </div>
+            <div id="taskArea" class="task-area"></div>
+            <div id="feedback" class="feedback" role="status"><span class="feedback-icon">✦</span><span id="feedbackText">观察一下，露露会陪你慢慢来。</span></div>
+            <div class="mission-footer">
+              <button id="undoButton" class="button button-quiet" type="button" disabled><span>↶</span> 撤回一步</button>
+              <div class="footer-hint">每一步都可以重来 <span>·</span> 不会扣分</div>
+              <button id="resetButton" class="button button-quiet" type="button"><span>↻</span> 重新开始</button>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section id="finishScreen" class="screen finish-screen is-hidden" aria-labelledby="finishTitle">
+        <div class="finish-confetti" aria-hidden="true"><span>✦</span><span>·</span><span>✧</span><span>✦</span><span>·</span><span>✧</span></div>
+        <div class="finish-badge"><div class="badge-inner">✦</div></div>
+        <p class="eyebrow">MISSION COMPLETE</p>
+        <h2 id="finishTitle">星芽塔亮起来啦！</h2>
+        <p class="finish-lead">你和露露一起完成了五个小任务。每一次观察、尝试和重来，都是很棒的学习。</p>
+        <div class="finish-stats"><div><strong id="finishStars">5</strong><span>颗星芽</span></div><div><strong id="finishHints">0</strong><span>次温柔提示</span></div><div><strong>∞</strong><span>继续探索</span></div></div>
+        <div class="finish-actions"><button id="replayButton" class="button button-primary button-large" type="button">再探险一次 <b>→</b></button><button id="finishHomeButton" class="button button-quiet" type="button">回到首页</button></div>
+        <p class="finish-microcopy">给家长：本原型无自建账号、广告或统计；语音由设备浏览器提供。</p>
+      </section>
+    </main>
+
+    <dialog id="parentDialog" class="parent-dialog">
+      <button id="closeParentButton" class="dialog-close" type="button" aria-label="关闭">×</button>
+      <span class="rail-kicker">FOR GROWN-UPS</span>
+      <h2>给一起玩的家长</h2>
+      <p>星芽探险队把逻辑、记忆、基础英语和数量感藏在轻松的小任务里。孩子答错时不会扣分，连续尝试后会出现更清晰的提示。</p>
+      <div class="parent-points"><span>◒</span><p><strong>适合 4–6 岁</strong><br />一轮约 5–8 分钟，可随时暂停。</p></div>
+      <div class="parent-points"><span>⌁</span><p><strong>本地原型</strong><br />无账号、广告、聊天或开发者侧行为统计；朗读功能由设备浏览器提供。</p></div>
+      <button id="dialogOkayButton" class="button button-primary" type="button">知道啦</button>
+    </dialog>
+  </body>
+</html>
