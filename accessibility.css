@@ -1,0 +1,64 @@
+body{font-size:16px}
+.identity strong{font-size:18px}
+.identity small{font-size:12px}
+.streak-pill{font-size:14px}
+.map-title{font-size:13px;padding:8px 12px}
+.place{font-size:13px;padding:8px 12px;border-radius:16px}
+.map-tip{font-size:11px}
+.task-head small{font-size:12px}
+.task-title{font-size:19px}
+.challenge-pill{font-size:12px;padding:9px 12px}
+.step-dot{width:38px;height:38px;font-size:18px}
+.steps:before{top:20px}
+.step label{font-size:11px}
+.steps{margin:10px 0 12px}
+.main-cta{height:50px;font-size:16px;border-radius:15px}
+.nav-item{font-size:12px;gap:3px}
+.nav-icon{font-size:24px;line-height:27px}
+.page-head h1{font-size:19px}
+.back-button,.home-button,.round-button{width:42px;height:42px;font-size:22px}
+.category-label,.section-title{font-size:16px}
+.category-label small{font-size:12px}
+.hero-card h2,.panel h2{font-size:18px}
+.hero-card p,.assessment p{font-size:14px;line-height:1.5}
+.hero-card{padding:18px}
+.topic-card{min-height:64px;padding:10px 12px}
+.topic-card .topic-icon{font-size:28px}
+.topic-card strong{font-size:13px}
+.topic-card em{font-size:18px}
+.dialogue-scene{height:82px;font-size:42px}
+.dialogue-scene span:nth-child(2){font-size:17px;font-weight:850}
+.speech-card{padding:12px;min-height:62px;gap:10px;border-radius:16px}
+.speaker{font-size:24px}
+.phrase strong{font-size:15px;line-height:1.25}
+.phrase small{font-size:13px;margin-top:4px}
+.audio-button{width:38px;height:38px;font-size:18px}
+.chip{padding:9px 12px;font-size:12px}
+.secondary-cta,.orange-cta{padding:13px 10px;font-size:14px;min-height:48px}
+.soft-row button{font-size:12px;padding:11px 8px;min-height:43px}
+.study-card{min-height:230px}
+.study-emoji{font-size:72px}
+.study-word{font-size:32px}
+.study-phonetic{font-size:16px}
+.study-translation{font-size:17px}
+.choice{min-height:58px;font-size:15px;padding:10px}
+.feedback{font-size:14px;line-height:1.45;min-height:24px}
+.review-card{padding:16px}
+.review-row .emoji{font-size:36px}
+.review-row strong{font-size:17px}
+.review-row small{font-size:13px;margin-top:3px}
+.stat strong{font-size:21px}
+.stat small{font-size:12px}
+.assessment{padding:16px}
+.assessment-head{font-size:14px}
+.modal{max-height:85%;overflow-y:auto;padding:22px}
+.modal h2{font-size:21px}
+.modal p{font-size:15px}
+.privacy-note{font-size:12px;color:#8195a5;line-height:1.5}
+.replay-recording{width:100%;margin-top:8px;color:#377fbe;background:#e8f3fc}
+.replay-recording:disabled{opacity:.45;cursor:not-allowed}
+.shadowing-launch{width:100%;margin-top:10px;background:linear-gradient(#ffb974,#ff9850);box-shadow:0 4px 0 #e78038}
+.is-recording{background:#e45454!important;animation:record-pulse .8s infinite alternate}
+@keyframes record-pulse{to{filter:brightness(.83);transform:scale(.98)}}
+.toast{font-size:14px;padding:11px 17px}
+@media(max-width:390px){.page-pad{padding-left:12px;padding-right:12px}.step label{font-size:10px}.place{font-size:12px;padding:7px 9px}.topic-card strong{font-size:12px}}
