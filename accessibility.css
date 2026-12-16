@@ -60,5 +60,17 @@ body{font-size:16px}
 .shadowing-launch{width:100%;margin-top:10px;background:linear-gradient(#ffb974,#ff9850);box-shadow:0 4px 0 #e78038}
 .is-recording{background:#e45454!important;animation:record-pulse .8s infinite alternate}
 @keyframes record-pulse{to{filter:brightness(.83);transform:scale(.98)}}
+.modal.answer-celebrate{animation:correct-pop .42s cubic-bezier(.2,1.5,.45,1)}
+.correct-banner{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:4px;margin:-6px auto 12px;padding:14px 18px;border-radius:18px;background:linear-gradient(135deg,#fff3b8,#d8f8d8);color:#277c5e;box-shadow:0 5px 16px #41a87928;animation:banner-in .35s ease-out}
+.correct-banner strong{font-size:26px;line-height:1.1}
+.correct-banner>span:last-child{font-size:15px;font-weight:850}
+.celebration-stars{font-size:25px;letter-spacing:3px;animation:star-twinkle .55s ease-in-out infinite alternate}
+.confetti-burst{position:absolute;z-index:3;inset:34% 0 auto;height:10px;pointer-events:none}
+.confetti-burst i{position:absolute;left:50%;top:0;font-size:25px;font-style:normal;animation:confetti-fly 1.35s cubic-bezier(.15,.65,.35,1) forwards;transform:rotate(var(--angle)) translateY(-6px)}
+@keyframes correct-pop{0%{transform:scale(.94)}55%{transform:scale(1.035)}100%{transform:scale(1)}}
+@keyframes banner-in{0%{opacity:0;transform:translateY(-12px) scale(.85)}100%{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes star-twinkle{to{transform:scale(1.13) rotate(-4deg);filter:brightness(1.12)}}
+@keyframes confetti-fly{0%{opacity:0;transform:rotate(var(--angle)) translateY(-6px) scale(.4)}15%{opacity:1}100%{opacity:0;transform:rotate(var(--angle)) translateY(calc(-70px - var(--i)*3px)) translateX(calc((var(--i) - 7.5)*12px)) scale(1.05)}}
+@media(prefers-reduced-motion:reduce){.modal.answer-celebrate,.correct-banner,.celebration-stars,.confetti-burst i{animation-duration:.01ms;animation-iteration-count:1}}
 .toast{font-size:14px;padding:11px 17px}
 @media(max-width:390px){.page-pad{padding-left:12px;padding-right:12px}.step label{font-size:10px}.place{font-size:12px;padding:7px 9px}.topic-card strong{font-size:12px}}
