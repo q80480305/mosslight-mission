@@ -18,3 +18,8 @@
 	Request:  http://request.kenney.nl
 
 	Follow on Twitter for updates: @KenneyNL (www.twitter.com/kenneynl)
+Additional animal illustrations (CC0 Public Domain)
+- seal-baby.png — “Baby seal drawing”, by Susa, CC0 1.0, from Clipart.Free / Openclipart
+  https://clipart.free/clipart/baby-seal-drawing-260187/
+- snake-cartoon.png — “Cartoon Snake”, by ciefish, CC0 1.0, from Clipart.Free / Openclipart
+  https://clipart.free/clipart/cartoon-snake-204488/

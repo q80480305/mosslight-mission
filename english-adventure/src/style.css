@@ -3,15 +3,15 @@
 @media(max-width:500px){.bunny-shadow{width:110px;right:12px}}
 
 /* Let the subject dominate each card so preschool learners can recognize it quickly. */
-.choice{min-height:176px}
-.choice-art{width:124px;height:112px}
+.choice{min-height:198px}
+.choice-art{width:150px;height:136px}
 .choice-art>.drawn-illustration{max-width:100%;max-height:100%;min-width:0;min-height:0;object-fit:contain}
 .memory-card{height:96px}
-.memory-face .drawn-illustration{width:86px;height:80px}
-.match-pic,.match-word{height:90px}
-.match-pic .drawn-illustration{width:82px;height:78px}
-@media(max-width:750px){.choice{min-height:158px}.choice-art{width:104px;height:96px}}
-@media(max-width:500px){.choice{min-height:148px}.choice-art{width:90px;height:84px}.memory-card{height:88px}.memory-face .drawn-illustration{width:78px;height:72px}.match-pic,.match-word{height:84px}.match-pic .drawn-illustration{width:76px;height:72px}}
+.memory-face .drawn-illustration{width:94px;height:88px}
+.match-pic,.match-word{height:96px}
+.match-pic .drawn-illustration{width:90px;height:86px}
+@media(max-width:750px){.choice{min-height:170px}.choice-art{width:116px;height:106px}}
+@media(max-width:500px){.choice{min-height:154px}.choice-art{width:96px;height:88px}.memory-card{height:92px}.memory-face .drawn-illustration{width:82px;height:76px}.match-pic,.match-word{height:88px}.match-pic .drawn-illustration{width:78px;height:74px}}
 .bunny{width:210px;height:225px;object-fit:contain;filter:drop-shadow(0 17px 12px #558f6740);animation:bob 3.2s ease-in-out infinite}.buddy-small img{width:58px;height:61px;object-fit:contain}.win-character{display:flex;justify-content:center;align-items:center;gap:6px}.win-character img{width:68px;height:71px;object-fit:contain}.gate-math{font-size:32px;font-weight:900;color:#e58c76;margin:17px}.gate-options{display:flex;justify-content:center;gap:10px}.gate-options button{width:54px;height:48px;border:2px solid #e7efdf;background:#f9fbee;border-radius:15px;color:#587862;font-size:19px;font-weight:900;cursor:pointer}
 @media(max-width:500px){.bunny{width:140px;height:150px}.buddy-small img{width:48px;height:50px}}
 .mode-page{max-width:950px;margin:24px auto 70px;padding:0 22px}.mode-hero{display:flex;align-items:center;gap:18px;margin:24px 0}.mode-hero>span{width:74px;height:74px;border-radius:24px;background:#ffffffb8;display:grid;place-items:center;font-size:43px}.mode-hero h1{margin:3px 0;font-size:32px;color:#405b4c}.mode-hero p{margin:5px 0;color:#7e9888;font-size:13px}.mode-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.mode-card{position:relative;text-align:left;min-height:130px;padding:17px;border:1px solid #e5eee3;border-radius:22px;background:#fffefa;color:#506b59;cursor:pointer;animation:rise .4s both;animation-delay:var(--delay);transition:.18s}.mode-card:hover{transform:translateY(-4px);box-shadow:0 12px 25px #68876920}.mode-card>span,.mode-card>b,.mode-card>small{display:block}.mode-card>span{font-size:30px;margin-bottom:8px}.mode-card>b{font-size:15px}.mode-card>small{margin-top:4px;color:#91a597;font-size:10px}.mode-card>i{position:absolute;right:14px;top:16px;color:#adc4b1;font-style:normal}.memory-grid{max-width:475px;margin:22px auto;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.memory-card{height:82px;border:2px solid #e5eedf;border-radius:17px;background:#d8efcf;color:#54725d;cursor:pointer;position:relative;font:800 13px inherit}.memory-face,.memory-back{position:absolute;inset:0;display:grid;place-items:center;border-radius:14px;opacity:0;transition:.15s}.memory-face{background:#fffdf3;font-size:22px}.memory-face .drawn-illustration{width:72px;height:66px}.memory-back{opacity:1;font-size:25px}.memory-card.flipped .memory-back,.memory-card.matched .memory-back{opacity:0}.memory-card.flipped .memory-face,.memory-card.matched .memory-face{opacity:1}.memory-card.matched{border-color:#90d19a}.drop-target{border:2px dashed #a8cf9d;border-radius:14px;padding:8px!important;color:#689476!important}.puzzle-choices .choice{touch-action:manipulation}
